@@ -8,7 +8,7 @@
 	<span style="font-size:16px;">#最新直播盒子#注册邀请码:222777</span>
 </h4>
 <h4>
-	<span style="font-size:18px;">APP下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/EZClyvt" target="_blank"><span style="font-size:16px;">http://t.cn/EZClyvt</span></a></span>
+	<span style="font-size:18px;">APP下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/Ewlgb5T" target="_blank"><span style="font-size:16px;">http://t.cn/Ewlgb5T</span></a></span>
 </h4>
 <p>
 	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开下载</span>
