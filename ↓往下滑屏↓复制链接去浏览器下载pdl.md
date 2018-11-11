@@ -11,7 +11,7 @@
 	<span style="font-size:16px;">#Banana用户用原账号登录帝王，会员不变</span>
 </p>
 <h4>
-	<span style="font-size:18px;">帝王(原Banana)下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/EAC3rQa" target="_blank"><span style="font-size:16px;">http://t.cn/EAC3rQa</span></a></span>
+	<span style="font-size:18px;">帝王(原Banana)下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/EZClyvt" target="_blank"><span style="font-size:16px;">http://t.cn/EZClyvt</span></a></span>
 </h4>
 <p>
 	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开下载</span>
