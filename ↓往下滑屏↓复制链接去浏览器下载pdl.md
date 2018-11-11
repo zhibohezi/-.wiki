@@ -27,6 +27,9 @@
 		<span style="font-size:10px;">####复制链接去浏览器中打开下载 ####</span> 
 	</p>
 </h4>
+<h4>
+	<span style="font-size:18px;">潘多拉下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/Ewlgb5T" target="_blank"><span style="font-size:16px;">http://t.cn/Ewlgb5T</span></a></span>
+</h4>
 <p>
 	<br />
 </p>
