@@ -2,10 +2,7 @@
 	<span style="font-size:18px;">upupupupupupupupupupupupan1</span>
 </h4>
 <h4>
-	<span style="font-size:18px;">一个盒子就够了:汇聚100多个美女平台</span>
-</h4>
-<h4>
-	<span style="font-size:16px;">#帝王#潘多拉#</span>
+	<span style="font-size:18px;">帝王＆潘多拉:汇聚100多个美女平台</span>
 </h4>
 <p>
 	<span style="font-size:16px;">#Banana用户用原账号登录帝王，会员不变</span>
