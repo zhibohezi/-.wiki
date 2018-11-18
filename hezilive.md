@@ -22,7 +22,7 @@
 	</p>
 </h4>
 <p>
-	<span style="font-size:16px;">#Banana用户用原账号登录帝王，会员不变</span>
+	<span style="font-size:16px;">#===============================</span>
 </p>
 <h4>
 	<span style="font-size:16px;">帝王(原Banana) 注册邀请码:222777</span>
@@ -32,6 +32,9 @@
 </h4>
 <p>
 	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开下载</span>
+</p>
+<p>
+	<span style="font-size:16px;">#Banana用户用原账号登录帝王，会员不变</span>
 </p>
 <p>
 	<br />
