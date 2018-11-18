@@ -33,14 +33,6 @@
 <p>
 	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开下载</span>
 </p>
-<h4>
-	<p>
-		<span style="font-size:10px;">####QQ和微信里无法下载！####</span> 
-	</p>
-	<p>
-		<span style="font-size:10px;">####复制链接去浏览器中打开下载 ####</span> 
-	</p>
-</h4>
 <p>
 	<br />
 </p>
