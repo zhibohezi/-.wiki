@@ -28,7 +28,7 @@
 	<span style="font-size:16px;">帝王(原Banana) 注册邀请码:222777</span>
 </h4>
 <h4>
-	<span style="font-size:18px;">下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/EZKSXkT" target="_blank"><span style="font-size:16px;">http://t.cn/EZKSXkT</span></a></span>
+	<span style="font-size:18px;">下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/EZClyvt" target="_blank"><span style="font-size:16px;">http://t.cn/EZClyvt</span></a></span>
 </h4>
 <p>
 	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开下载</span>
