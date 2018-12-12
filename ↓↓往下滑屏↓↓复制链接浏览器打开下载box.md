@@ -20,7 +20,3 @@
 	<p>
 		<span style="font-size:10px;">####复制链接去浏览器中打开下载 ####</span> 
 	</p>
-</h4>
-<p>
-	<span style="font-size:16px;">#帝王、潘多拉 已关闭！下载最新BOX联系客服补卡密</span>
-</p>
