@@ -5,7 +5,7 @@
 	<span style="font-size:18px;">哇嘎:汇聚100多个美女平台，还有云播看片功能</span>
 </h4>
 <h4>
-	<span style="font-size:16px;">哇嘎注册邀请码:868305</span>
+	<span style="font-size:16px;">哇嘎注册邀请码:222777</span>
 </h4>
 <h4>
 	<span style="font-size:18px;">下载链接</span><span style="font-weight:normal;font-size:18px;">:&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/EU8b0id" target="_blank"><span style="font-size:16px;">http://t.cn/EU8b0id</span></a></span>
