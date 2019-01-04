@@ -19,5 +19,5 @@
 	</p>
 <p>
 <p>
-	<span style="font-size:16px;">#==片源多,喜欢看H片的推荐下载哇嘎App==</span>
+	<span style="font-size:16px;">#==片源多,喜欢看H片的就下载哇嘎App==</span>
 </p>
