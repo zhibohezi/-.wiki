@@ -1,9 +1,6 @@
 <h4>
 	<span style="font-size:18px;">upupupupupupupupupupupupxl</span>
 </h4>
-<p>
-	<span style="font-size:16px;">#=====================</span>
-</p>
 <h4>
 	<span style="font-size:18px;">哇嘎APP:汇聚100多个美女平台，还有云播看片功能</span>
 </h4>
