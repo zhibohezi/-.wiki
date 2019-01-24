@@ -23,9 +23,6 @@
 <p>
 	<span style="font-size:16px;">#=====================</span>
 <h4>
-	<span style="font-size:18px;">upupupupupupupupupupupupnice</span>
-</h4>
-<h4>
 	<span style="font-size:18px;">Nice看片神器:片源多！流畅不卡顿！</span>
 </h4>
 <h4>
