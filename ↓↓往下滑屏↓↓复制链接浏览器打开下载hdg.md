@@ -21,5 +21,5 @@
 		<span style="font-size:10px;">####复制链接去浏览器中打开下载 ####</span> 
 	</p>
 <p>
-	<span style="font-size:16px;">#=====================</span>
+	<span style="font-size:16px;">#=注册时请选择性别男 否则无法和主播视频=</span>
 <h4>
