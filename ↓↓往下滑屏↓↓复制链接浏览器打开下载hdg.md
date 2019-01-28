@@ -1,25 +1,19 @@
 <h4>
 	<span style="font-size:18px;">upupupupupupupupupupupuphdg</span>
 </h4>
+<p>
+		<span style="font-size:10px;">#直播盒子@一对一视频@H播平台@访问下方链接下载#</span> 
+	</p>
 <h4>
-	<span style="font-size:18px;">[蝴蝶谷]大尺度一对一直播平台！</span>
-</h4>
-<h4>
-	<span style="font-size:16px;">消费不贵，直奔主题！拒绝绿播！</span>
-</h4>
-<h4>
-	<span style="font-size:18px;">注册下载链接</span><span style="font-weight:normal;font-size:18px;">>>&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/EqAXxPg" target="_blank"><span style="font-size:16px;">http://t.cn/EqAXxPg</span></a></span>
+	<span style="font-size:18px;">APP下载导航页</span><span style="font-weight:normal;font-size:18px;">>>&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="http://t.cn/E5ukMKa" target="_blank"><span style="font-size:16px;">http://t.cn/E5ukMKa</span></a></span>
 </h4>
 <p>
 	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开下载</span>
 </p>
 <h4>
 	<p>
-		<span style="font-size:10px;">####QQ和微信里无法下载！####</span> 
+		<span style="font-size:10px;">####QQ 微信 推特里无法下载！####</span> 
 	</p>
 	<p>
-		<span style="font-size:10px;">####复制链接去浏览器中打开下载 ####</span> 
+		<span style="font-size:10px;">#直播盒子@一对一视频@H播平台@访问上方链接下载#</span> 
 	</p>
-<p>
-	<span style="font-size:16px;">#=注册时请选择性别男 否则无法和主播视频=</span>
-<h4>
