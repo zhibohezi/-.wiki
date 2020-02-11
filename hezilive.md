@@ -8,7 +8,7 @@
 	<span style="font-size:18px;">最新网址发布</span><span style="font-weight:normal;font-size:18px;">>>&nbsp;</span><span style="font-weight:normal;font-size:16px;"> &nbsp;</span><span style="font-weight:normal;font-size:24px;"><a href="https://baidu.com/" target="_blank"><span style="font-size:16px;">https://baidu.com/</span></a></span>
 </h4>
 <p>
-	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开下载</span>
+	<span style="font-size:16px;">#复制此链接↑↑↑↑↑↑去浏览器中打开</span>
 </p>
 <h4>
 	<p>
